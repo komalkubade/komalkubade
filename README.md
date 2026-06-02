@@ -120,12 +120,5 @@ Healthy Recipe Recommendation Platform
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=komal-kubade&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=komal-kubade&layout=compact)
-
----
 
 ⭐ Building scalable applications, learning emerging technologies, and solving real-world problems.
